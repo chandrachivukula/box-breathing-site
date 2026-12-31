@@ -16,3 +16,41 @@ p { margin: 0 0 12px; }
 a { color: var(--link); }
 .quiet, footer { color: var(--quiet); }
 footer { margin-top: 48px; font-size: 15px; }
+
+/* The colors of the app icon. */
+.support, .policy { --link: #0b6572; --fill: #0f6b78; --on-fill: #fff; --card: #fff; --line: #dfe3e6; --glow: #1f97a62e; }
+@media (prefers-color-scheme: dark) {
+  .support, .policy { --link: #74dbe2; --fill: #5ad8e0; --on-fill: #06262b; --card: #1f2224; --line: #363b3e; --glow: #1f97a63d; }
+}
+.support header {
+  text-align: center; margin-bottom: 40px;
+  background: radial-gradient(closest-side, var(--glow), transparent) center top / 340px 224px no-repeat;
+}
+.support header img { display: block; margin: 0 auto 24px; padding-top: 56px; box-sizing: content-box; }
+.support header p { max-width: 460px; margin: 0 auto 20px; }
+.support header .tagline { margin-bottom: 14px; color: var(--link); font-weight: 600; }
+.support header .quiet { margin: 10px auto 0; font-size: 15px; }
+.support h2 { font-size: 22px; margin: 0 0 12px; }
+.button {
+  display: inline-block; padding: 11px 24px; border-radius: 999px;
+  color: var(--on-fill); background: var(--fill); font-weight: 600; text-decoration: none;
+}
+.button:hover { filter: brightness(1.08); }
+.faq { background: var(--card); border: 1px solid var(--line); border-radius: 16px; overflow: hidden; }
+.faq details + details { border-top: 1px solid var(--line); }
+.faq summary {
+  display: flex; align-items: center; justify-content: space-between; gap: 16px;
+  padding: 16px 20px; font-weight: 600; cursor: pointer; list-style: none;
+}
+.faq summary::-webkit-details-marker { display: none; }
+.faq summary::after {
+  content: ""; flex: none; width: 8px; height: 8px; margin-right: 3px;
+  border: solid var(--quiet); border-width: 0 2px 2px 0; transform: translateY(-2px) rotate(45deg);
+}
+.faq details[open] summary::after { transform: translateY(2px) rotate(225deg); }
+.faq p { margin: 0; padding: 0 20px 16px; }
+.mark { width: 20px; height: 20px; vertical-align: -4px; fill: currentColor; }
+.support :focus-visible, .policy :focus-visible { outline: 3px solid var(--link); outline-offset: 2px; }
+.faq summary:focus-visible { outline-offset: -4px; border-radius: 16px; }
+.support footer { text-align: center; }
+.policy img { display: block; margin: 0 0 16px; }
