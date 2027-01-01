@@ -31,6 +31,7 @@ footer { margin-top: 48px; font-size: 15px; }
 .support header .tagline { margin-bottom: 14px; color: var(--link); font-weight: 600; }
 .support header .quiet { margin: 10px auto 0; font-size: 15px; }
 .support h2 { font-size: 22px; margin: 0 0 12px; }
+.support .faq + h2 { margin-top: 36px; }
 .button {
   display: inline-block; padding: 11px 24px; border-radius: 999px;
   color: var(--on-fill); background: var(--fill); font-weight: 600; text-decoration: none;
